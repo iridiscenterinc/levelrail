@@ -1,13 +1,13 @@
 # Download stats
 
-Generated 2026-12-16T15:59:11Z. GitHub counts are lifetime per asset and include CI and verification downloads.
+Generated 2026-12-17T11:41:40Z. GitHub counts are lifetime per asset and include CI and verification downloads.
 
 ## GitHub releases (binaries and packages by platform)
 
 | Release | linux-amd64 | linux-arm64 | darwin-amd64 | darwin-arm64 | windows-amd64 | windows-arm64 | scripts | installable | all assets |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 
-Downloads (installable files plus Docker server pulls): 9443.
+Downloads (installable files plus Docker server pulls): 9558.
 
 All releases: 0 installable, 0 all assets.
 
@@ -15,13 +15,13 @@ All releases: 0 installable, 0 all assets.
 
 | Channel | Count |
 |---|--:|
-| Docker Hub server pulls (lifetime) | 9443 |
-| Docker Hub agent pulls (lifetime) | 8117 |
+| Docker Hub server pulls (lifetime) | 9558 |
+| Docker Hub agent pulls (lifetime) | 8229 |
 | npm levelrail-cli (last month) | 8458 |
 | npm levelrail (last month) | 6897 |
 | npm @levelrail/cli (last month) | 6882 |
 | npm levelrail-mcp (last month) | 8001 |
-| Homebrew core installs (30 days) | 115 |
+| Homebrew core installs (30 days) | 128 |
 
 ## Not countable
 
