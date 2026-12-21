@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T10:51:04Z",
+  "generated": "2026-12-21T12:59:42Z",
   "repo": "iridiscenterinc/levelrail",
-  "downloads_total": 9836,
+  "downloads_total": 9876,
   "github": {
     "total_all": 0,
     "total_installable": 0,
@@ -9,15 +9,15 @@
   },
   "channels": {
     "dockerhub": {
-      "server_pulls": 9836,
-      "agent_pulls": 8611,
+      "server_pulls": 9876,
+      "agent_pulls": 8657,
       "note": "lifetime per repository, not per version"
     },
     "npm_last_month": {
-      "levelrail-cli": 7834,
-      "levelrail": 6209,
-      "@levelrail/cli": 6320,
-      "levelrail-mcp": 7304,
+      "levelrail-cli": 7830,
+      "levelrail": 6213,
+      "@levelrail/cli": 6325,
+      "levelrail-mcp": 7368,
       "note": "includes mirrors and CI"
     },
     "homebrew_core": {
